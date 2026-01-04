@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".BlankFragment">
+
+    <!-- TODO: Update blank fragment layout -->
+    <TextView
+        android:id="@+id/lblnombre"
+        android:text="@string/text1"
+        android:textSize="22sp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/lblgenero"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:text="@string/text2"
+        android:textSize="22sp"
+        android:translationX="-210sp"
+        android:translationY="60sp" />
+
+    <TextView
+        android:id="@+id/lbledad"
+        android:layout_width="300dp"
+        android:layout_height="51dp"
+        android:text="@string/text3"
+        android:textSize="22sp"
+        android:translationX="-512sp"
+        android:translationY="107sp" />
+
+
+</LinearLayout>

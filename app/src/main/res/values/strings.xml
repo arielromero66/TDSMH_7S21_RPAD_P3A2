@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">TSDMH_7S21_P3A2_HML</string>
+
+    <string name="btn1">CLICK</string>
+
+    //datos personales
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="text1">ROMERO POZOS ARIEL DAVID</string>
+    <string name="text2">Edad: 23 años</string>
+    <string name="text3">Escuela: TECNOLOGICO DE ESTUDIOS SUPERIORES DEL ESTADO DE MEXICO</string>
+
+</resources>
